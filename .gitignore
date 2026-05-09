@@ -1,0 +1,18 @@
+# Dev tools / not for live site
+Graphic-Artist-Skill-v6-share/
+assets/logo/generate_logo.py
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor junk
+.vscode/
+.idea/
+*.swp
+*~
+
+# Logs / temp
+*.log
+*.tmp
