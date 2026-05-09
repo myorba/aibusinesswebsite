@@ -19,14 +19,16 @@
           fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] },
           colors: {
             brand: {
-              50:  '#eff6ff',
-              100: '#dbeafe',
-              200: '#bfdbfe',
-              500: '#3b82f6',
-              600: '#2563eb',
-              700: '#1d4ed8',
-              800: '#1e40af',
-              900: '#1e3a8a',
+              50:  '#ecfeff',
+              100: '#d3f9fc',
+              200: '#a5f0f5',
+              300: '#6de4ec',
+              400: '#3bd0db',
+              500: '#1eb5c2',
+              600: '#0d96a3',
+              700: '#117683',
+              800: '#125d6a',
+              900: '#0e4853',
             },
             silver: {
               50:  '#f8fafc',
@@ -47,7 +49,7 @@
     body { font-family: 'Inter', system-ui, sans-serif; }
     .hero-bg {
       background:
-        radial-gradient(1200px 600px at 80% -10%, rgba(37,99,235,0.12), transparent 60%),
+        radial-gradient(1200px 600px at 80% -10%, rgba(30,181,194,0.15), transparent 60%),
         radial-gradient(900px 500px at -10% 110%, rgba(148,163,184,0.18), transparent 60%),
         linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
     }
@@ -59,17 +61,17 @@
     .hero-overlay {
       position: absolute; inset: 0; z-index: 1;
       background:
-        linear-gradient(180deg, rgba(15,23,42,0.55) 0%, rgba(15,23,42,0.35) 40%, rgba(15,23,42,0.75) 100%),
-        radial-gradient(900px 500px at 50% 30%, rgba(37,99,235,0.25), transparent 60%);
+        linear-gradient(180deg, rgba(5,12,16,0.55) 0%, rgba(5,12,16,0.30) 40%, rgba(5,12,16,0.80) 100%),
+        radial-gradient(900px 500px at 50% 30%, rgba(59,208,219,0.18), transparent 60%);
     }
     .step-card { transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease; }
-    .step-card:hover { transform: translateY(-4px); box-shadow: 0 20px 40px -20px rgba(30,64,175,0.25); border-color: #bfdbfe; }
+    .step-card:hover { transform: translateY(-4px); box-shadow: 0 20px 40px -20px rgba(13,150,163,0.30); border-color: #a5f0f5; }
     .btn-primary {
-      background: linear-gradient(180deg, #2563eb 0%, #1d4ed8 100%);
-      box-shadow: 0 10px 25px -10px rgba(37,99,235,0.6), inset 0 1px 0 rgba(255,255,255,0.2);
+      background: linear-gradient(180deg, #1eb5c2 0%, #0d96a3 100%);
+      box-shadow: 0 10px 25px -10px rgba(30,181,194,0.65), inset 0 1px 0 rgba(255,255,255,0.25);
       transition: transform .2s ease, box-shadow .2s ease, filter .2s ease;
     }
-    .btn-primary:hover { transform: translateY(-1px); filter: brightness(1.05); box-shadow: 0 16px 30px -10px rgba(37,99,235,0.7); }
+    .btn-primary:hover { transform: translateY(-1px); filter: brightness(1.08); box-shadow: 0 16px 30px -10px rgba(30,181,194,0.75); }
     .btn-secondary { transition: background-color .2s ease, border-color .2s ease, color .2s ease; }
   </style>
 </head>
@@ -78,10 +80,7 @@
 
   <!-- Header -->
   <header class="absolute top-0 left-0 right-0 z-20">
-    <div class="max-w-6xl mx-auto px-6 py-5 flex items-center justify-between">
-      <a href="#" class="flex items-center gap-3">
-        <img src="assets/logo/AIBI_logo_LIGHT-text_on_BLACK-bg.png" alt="AI Business Innovations" class="h-16 sm:h-20 w-auto drop-shadow-lg" />
-      </a>
+    <div class="max-w-6xl mx-auto px-6 py-5 flex items-center justify-end">
       <a href="https://calendly.com/monica-aibusinessinnovations/new-meeting"
          target="_blank" rel="noopener"
          class="btn-secondary hidden sm:inline-flex items-center gap-2 text-sm font-semibold text-white/90 border border-white/30 hover:border-white hover:bg-white/10 backdrop-blur-sm px-4 py-2 rounded-full">
@@ -100,11 +99,11 @@
 
     <div class="max-w-4xl mx-auto px-6 text-center relative z-10 w-full">
       <span class="inline-flex items-center gap-2 text-xs font-semibold tracking-wider uppercase text-white bg-white/10 border border-white/25 backdrop-blur-sm px-3 py-1 rounded-full">
-        <span class="w-1.5 h-1.5 rounded-full bg-brand-200"></span>
+        <span class="w-1.5 h-1.5 rounded-full bg-brand-300 shadow-[0_0_8px_rgba(109,228,236,0.9)]"></span>
         AI consulting &amp; custom builds
       </span>
       <h1 class="mt-6 text-4xl sm:text-6xl font-extrabold tracking-tight leading-[1.05] text-white drop-shadow-lg">
-        AI that <span class="bg-gradient-to-r from-brand-200 to-white bg-clip-text text-transparent">10x's</span> solo founders.
+        AI that <span class="bg-gradient-to-r from-brand-300 via-brand-200 to-white bg-clip-text text-transparent">10x's</span> solo founders.
       </h1>
       <p class="mt-6 text-lg sm:text-xl text-slate-100/90 leading-relaxed max-w-2xl mx-auto drop-shadow">
         You're building something. We make sure AI is your unfair advantage — not another rabbit hole. AI Business Innovations builds custom apps and automations that take the busywork off your plate so you can sell more, ship faster, and grow without hiring.
@@ -179,10 +178,10 @@
 
   <!-- Closing CTA -->
   <section class="py-24 sm:py-28 relative overflow-hidden">
-    <div class="absolute inset-0 bg-gradient-to-br from-brand-700 via-brand-800 to-slate-900"></div>
-    <div class="absolute inset-0 opacity-20" style="background: radial-gradient(800px 400px at 20% 0%, rgba(255,255,255,0.4), transparent 60%);"></div>
+    <div class="absolute inset-0" style="background: linear-gradient(135deg, #050b0e 0%, #0e4853 50%, #050b0e 100%);"></div>
+    <div class="absolute inset-0" style="background: radial-gradient(700px 350px at 20% 0%, rgba(59,208,219,0.35), transparent 60%), radial-gradient(600px 300px at 85% 100%, rgba(109,228,236,0.18), transparent 60%);"></div>
     <div class="max-w-3xl mx-auto px-6 text-center relative z-10">
-      <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white">
+      <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white drop-shadow-lg">
         Ready to put AI to work?
       </h2>
       <p class="mt-5 text-lg sm:text-xl text-brand-100 leading-relaxed">
@@ -191,7 +190,7 @@
       <div class="mt-10">
         <a href="https://calendly.com/monica-aibusinessinnovations/new-meeting"
            target="_blank" rel="noopener"
-           class="inline-flex items-center gap-2 bg-white text-brand-800 hover:bg-brand-50 font-semibold px-8 py-4 rounded-full text-base shadow-2xl shadow-black/20 transition">
+           class="inline-flex items-center gap-2 bg-white text-brand-800 hover:bg-brand-50 font-semibold px-8 py-4 rounded-full text-base shadow-2xl shadow-black/40 transition">
           Book a discovery call
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
         </a>
